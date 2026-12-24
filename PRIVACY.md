@@ -1,0 +1,73 @@
+<div dir="rtl">
+
+# سياسة خصوصية تطبيق صلاتي
+
+## باختصار
+
+سجل صلواتك وصيامك وقضاؤك يبقى على هاتفك، ولا يصل إلينا. لا حسابات ولا إعلانات ولا أدوات تتبّع، ولا نبيع أي بيانات.
+
+## الموقع
+
+إن سمحت به، يُستخدم موقعك التقريبي أثناء فتح التطبيق لحساب المواقيت والقبلة. يُرسل مكانك مقرّبًا (نحو 1 كم) أو اسم مدينتك إلى خدمة Aladhan للمواقيت وخدمة Open-Meteo للطقس، ويُطلب اسم المدينة من خدمة العناوين في هاتفك. يمكنك كتابة المدينة بدلًا من ذلك.
+
+## الصوت
+
+عند الاستماع أو التحميل تُنزَّل التسجيلات من خوادم خارجية (Islamic Network وGitHub وAssabile). وكأي اتصال بالإنترنت، يظهر لها عنوان IP.
+
+## عدد المستخدمين
+
+يزيد هاتفك عدّادًا عامًا في خدمة Abacus بمقدار واحد، دون اسم أو رقم جهاز أو موقع. يمكنك إيقافه من الإعدادات.
+
+## التحديثات
+
+النسخة التي حُمّلت من خارج Google Play تسأل GitHub عن وجود نسخة أحدث. نسخة Google Play يحدّثها المتجر.
+
+## النسخ الاحتياطي والحذف
+
+قد يحفظ هاتفك نسخة من الإعدادات والسجل في حسابك على Google إن كان النسخ الاحتياطي مفعّلًا. حذف بيانات التطبيق أو إزالته يحذف ما على الهاتف، ولا توجد نسخة عندنا.
+
+## الأذونات
+
+الإشعارات للأذان والتذكير، والمنبّهات الدقيقة ليأتي في دقيقته، والموقع التقريبي للمواقيت، والتشغيل في الخلفية للأذان والتلاوة والتحميل.
+
+## الأطفال والتواصل
+
+التطبيق للجميع ولا يجمع بيانات من الأطفال. لأي سؤال: github.com/Hassan0973/salati-updates/issues. آخر تحديث: 24 ديسمبر 2026.
+
+</div>
+
+---
+
+# Salati privacy policy
+
+## In short
+
+Your prayer, fasting and qadaa log stays on your phone and never reaches us. There are no accounts, no ads and no trackers, and we sell no data.
+
+## Location
+
+If you allow it, your approximate location is used while the app is open to work out the times and the qibla. Your place, rounded to about 1 km, or the name of your city is sent to Aladhan for the times and to Open-Meteo for the weather, and the name of the city is asked from your phone's address service. You can type a city instead.
+
+## Audio
+
+When you listen or download, recordings come from outside servers (Islamic Network, GitHub and Assabile). As with any internet connection, they see an IP address.
+
+## Number of users
+
+Your phone adds one to a public counter at the Abacus service, with no name, device number or location. You can turn this off in the settings.
+
+## Updates
+
+The version downloaded outside Google Play asks GitHub whether there is a newer one. The Google Play version is updated by the store.
+
+## Backup and deletion
+
+Your phone may keep a copy of the settings and the log in your Google account if backup is on. Clearing the app's data or removing the app deletes what is on the phone. We hold no copy.
+
+## Permissions
+
+Notifications for the adhan and reminders, exact alarms so that it comes on the minute, approximate location for the times, and background work for the adhan, recitation and downloads.
+
+## Children and contact
+
+The app is for everyone and collects no data from children. Questions: github.com/Hassan0973/salati-updates/issues. Last updated: 24 December 2026.
