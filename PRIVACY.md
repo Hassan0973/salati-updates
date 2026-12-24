@@ -16,7 +16,7 @@
 
 ## عدد المستخدمين
 
-يزيد هاتفك عدّادًا عامًا في خدمة Abacus بمقدار واحد، دون اسم أو رقم جهاز أو موقع. يمكنك إيقافه من الإعدادات.
+يزيد هاتفك عدّادًا عامًا في خدمة Abacus بمقدار واحد، ومعه عدّاد بلدك (اسم البلد فقط، من المنطقة الزمنية)، دون اسم أو رقم جهاز أو مدينة. الأعداد يراها كل المستخدمين. يمكنك إيقافه من الإعدادات.
 
 ## التحديثات
 
@@ -54,7 +54,7 @@ When you listen or download, recordings come from outside servers (Islamic Netwo
 
 ## Number of users
 
-Your phone adds one to a public counter at the Abacus service, with no name, device number or location. You can turn this off in the settings.
+Your phone adds one to a public counter at the Abacus service, and one to your country's counter (the country only, from the time zone), with no name, device number or city. Everyone can see the numbers. You can turn this off in the settings.
 
 ## Updates
 
