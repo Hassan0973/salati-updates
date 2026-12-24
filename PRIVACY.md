@@ -16,7 +16,7 @@
 
 ## عدد المستخدمين
 
-يزيد هاتفك عدّادًا عامًا في خدمة Abacus بمقدار واحد، ومعه عدّاد بلدك (اسم البلد فقط، من المنطقة الزمنية)، دون اسم أو رقم جهاز أو مدينة. الأعداد يراها كل المستخدمين. يمكنك إيقافه من الإعدادات.
+أثناء استخدام التطبيق يزيد هاتفك عدّادات عامة في خدمة Abacus: المستخدمون الآن (مرة كل خمس دقائق)، والمستخدمون اليوم، وكل الهواتف، ومثلها لبلدك الآن واليوم (اسم البلد فقط، من المنطقة الزمنية)، دون اسم أو رقم جهاز أو مدينة. الأعداد يراها كل المستخدمين. يمكنك إيقافه من الإعدادات.
 
 ## التحديثات
 
@@ -54,7 +54,7 @@ When you listen or download, recordings come from outside servers (Islamic Netwo
 
 ## Number of users
 
-Your phone adds one to a public counter at the Abacus service, and one to your country's counter (the country only, from the time zone), with no name, device number or city. Everyone can see the numbers. You can turn this off in the settings.
+While you use the app, your phone adds to public counters at the Abacus service: people using it now (once every five minutes), today, and all phones, and the same for your country now and today (the country only, from the time zone), with no name, device number or city. Everyone can see the numbers. You can turn this off in the settings.
 
 ## Updates
 
