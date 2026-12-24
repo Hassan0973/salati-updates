@@ -8,7 +8,7 @@
 
 ## الموقع
 
-إن سمحت به، يُستخدم موقعك التقريبي أثناء فتح التطبيق لحساب المواقيت والقبلة. يُرسل مكانك مقرّبًا (نحو 1 كم) أو اسم مدينتك إلى خدمة Aladhan للمواقيت وخدمة Open-Meteo للطقس، ويُطلب اسم المدينة من خدمة العناوين في هاتفك. يمكنك كتابة المدينة بدلًا من ذلك.
+إن سمحت به، يُستخدم موقعك التقريبي أثناء فتح التطبيق لحساب المواقيت والقبلة. يُرسل مكانك مقرّبًا (نحو 1 كم) أو اسم مدينتك إلى خدمة Aladhan للمواقيت وخدمة Open-Meteo للطقس، ويُطلب اسم المدينة من خدمة العناوين في هاتفك. يمكنك كتابة المدينة بدلًا من ذلك. وعند فتح القبلة على خريطة الشوارع يُطلب موقعك الدقيق ليظهر مبناك، ويُستخدم على الهاتف ولا يُحفظ، وتُحمّل صور المنطقة الظاهرة من OpenStreetMap.
 
 ## الصوت
 
@@ -28,7 +28,7 @@
 
 ## الأذونات
 
-الإشعارات للأذان والتذكير، والمنبّهات الدقيقة ليأتي في دقيقته، والموقع التقريبي للمواقيت، والتشغيل في الخلفية للأذان والتلاوة والتحميل.
+الإشعارات للأذان والتذكير، والمنبّهات الدقيقة ليأتي في دقيقته، والموقع للمواقيت والقبلة، والتشغيل في الخلفية للأذان والتلاوة والتحميل.
 
 ## الأطفال والتواصل
 
@@ -46,7 +46,7 @@ Your prayer, fasting and qadaa log stays on your phone and never reaches us. The
 
 ## Location
 
-If you allow it, your approximate location is used while the app is open to work out the times and the qibla. Your place, rounded to about 1 km, or the name of your city is sent to Aladhan for the times and to Open-Meteo for the weather, and the name of the city is asked from your phone's address service. You can type a city instead.
+If you allow it, your approximate location is used while the app is open to work out the times and the qibla. Your place, rounded to about 1 km, or the name of your city is sent to Aladhan for the times and to Open-Meteo for the weather, and the name of the city is asked from your phone's address service. You can type a city instead. When you open the qibla on the street map, your precise location is asked for to show your building; it is used on the phone and not stored, and pictures of the visible area come from OpenStreetMap.
 
 ## Audio
 
@@ -66,7 +66,7 @@ Your phone may keep a copy of the settings and the log in your Google account if
 
 ## Permissions
 
-Notifications for the adhan and reminders, exact alarms so that it comes on the minute, approximate location for the times, and background work for the adhan, recitation and downloads.
+Notifications for the adhan and reminders, exact alarms so that it comes on the minute, location for the times and the qibla, and background work for the adhan, recitation and downloads.
 
 ## Children and contact
 
