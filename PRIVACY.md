@@ -28,7 +28,7 @@
 
 ## الأذونات
 
-الإشعارات للأذان والتذكير، والمنبّهات الدقيقة ليأتي في دقيقته، والموقع للمواقيت والقبلة، والتشغيل في الخلفية للأذان والتلاوة والتحميل.
+الإشعارات للأذان والتذكير، والمنبّهات الدقيقة ليأتي في دقيقته، والموقع للمواقيت والقبلة، والكاميرا للقبلة إن اخترتها، والتشغيل في الخلفية للأذان والتلاوة والتحميل.
 
 ## الأطفال والتواصل
 
@@ -66,7 +66,7 @@ Your phone may keep a copy of the settings and the log in your Google account if
 
 ## Permissions
 
-Notifications for the adhan and reminders, exact alarms so that it comes on the minute, location for the times and the qibla, and background work for the adhan, recitation and downloads.
+Notifications for the adhan and reminders, exact alarms so that it comes on the minute, location for the times and the qibla, the camera for the qibla if you choose it, and background work for the adhan, recitation and downloads.
 
 ## Children and contact
 
