@@ -8,7 +8,7 @@
 
 ## الموقع
 
-إن سمحت به، يُستخدم موقعك التقريبي أثناء فتح التطبيق لحساب المواقيت والقبلة. يُرسل مكانك مقرّبًا (نحو 1 كم) أو اسم مدينتك إلى خدمة Aladhan للمواقيت وخدمة Open-Meteo للطقس، ويُطلب اسم المدينة من خدمة العناوين في هاتفك. يمكنك كتابة المدينة بدلًا من ذلك. وعند فتح القبلة على خريطة الشوارع يُطلب موقعك الدقيق ليظهر مبناك، ويُستخدم على الهاتف ولا يُحفظ، وتُحمّل صور المنطقة الظاهرة من OpenStreetMap.
+إن سمحت به، يُستخدم موقعك التقريبي أثناء فتح التطبيق لحساب المواقيت والقبلة. يُرسل مكانك مقرّبًا (نحو 1 كم) أو اسم مدينتك إلى خدمة Aladhan للمواقيت وخدمة Open-Meteo للطقس، ويُطلب اسم المدينة من خدمة العناوين في هاتفك. يمكنك كتابة المدينة بدلًا من ذلك. وعند فتح القبلة على خريطة الشوارع يُطلب موقعك الدقيق ليظهر مبناك، ويُستخدم على الهاتف ولا يُحفظ، وتُحمّل صور المنطقة الظاهرة من OpenStreetMap. وعند فتح أقرب مسجد يُرسل مكانك مقرّبًا (نحو 2 كم) إلى خدمة Overpass، وهي خدمة بحث في بيانات OpenStreetMap، لجلب المساجد حولك، وتُحسب المسافات على هاتفك.
 
 ## الصوت
 
@@ -32,7 +32,7 @@
 
 ## الأطفال والتواصل
 
-التطبيق للجميع ولا يجمع بيانات من الأطفال. لأي سؤال: github.com/Hassan0973/salati-updates/issues. آخر تحديث: 24 ديسمبر 2026.
+التطبيق للجميع ولا يجمع بيانات من الأطفال. لأي سؤال: github.com/Hassan0973/salati-updates/issues. آخر تحديث: 25 ديسمبر 2026.
 
 </div>
 
@@ -46,7 +46,7 @@ Your prayer, fasting and qadaa log stays on your phone and never reaches us. The
 
 ## Location
 
-If you allow it, your approximate location is used while the app is open to work out the times and the qibla. Your place, rounded to about 1 km, or the name of your city is sent to Aladhan for the times and to Open-Meteo for the weather, and the name of the city is asked from your phone's address service. You can type a city instead. When you open the qibla on the street map, your precise location is asked for to show your building; it is used on the phone and not stored, and pictures of the visible area come from OpenStreetMap.
+If you allow it, your approximate location is used while the app is open to work out the times and the qibla. Your place, rounded to about 1 km, or the name of your city is sent to Aladhan for the times and to Open-Meteo for the weather, and the name of the city is asked from your phone's address service. You can type a city instead. When you open the qibla on the street map, your precise location is asked for to show your building; it is used on the phone and not stored, and pictures of the visible area come from OpenStreetMap. When you open the nearest mosque, your place, rounded to about 2 km, is sent to Overpass, a search service for OpenStreetMap data, to fetch the mosques around you; the distances are worked out on your phone.
 
 ## Audio
 
@@ -70,4 +70,4 @@ Notifications for the adhan and reminders, exact alarms so that it comes on the 
 
 ## Children and contact
 
-The app is for everyone and collects no data from children. Questions: github.com/Hassan0973/salati-updates/issues. Last updated: 24 December 2026.
+The app is for everyone and collects no data from children. Questions: github.com/Hassan0973/salati-updates/issues. Last updated: 25 December 2026.
