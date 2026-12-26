@@ -18,6 +18,10 @@
 
 أثناء استخدام التطبيق يزيد هاتفك عدّادات عامة في خدمة Abacus: المستخدمون الآن (مرة كل خمس دقائق)، والمستخدمون اليوم، وكل الهواتف، ومثلها لبلدك الآن واليوم (اسم البلد فقط، من المنطقة الزمنية)، دون اسم أو رقم جهاز أو مدينة. الأعداد يراها كل المستخدمين. يمكنك إيقافه من الإعدادات.
 
+## المشاركة والتحدي
+
+إذا أرسلت التطبيق لصديق، يحمل الملف رقم دعوة عشوائيًا، ليس فيه شيء عنك. وعندما يفتح صديقك التطبيق أول مرة يزيد هاتفه عدّاد هذا الرقم واحدًا في خدمة Abacus، دون أي شيء عنه، ولا يحدث ذلك إن أوقف «احسبني مع المستخدمين». ولا يسأل هاتفك عن عدّاد رقمك إلا عندما تفتح صفحة «شارك صلاتي». وإذا اشتركت في تحدٍّ مع أصحابك، يُحفظ الاسم القصير الذي تكتبه ونسبة إنجازك فقط في عدّادات عامة في الخدمة نفسها، ويراهما من معه رقم التحدي. لا يُرسل شيء إن لم تشترك، والخروج يوقف الإرسال، وما أُرسل يبقى في الخدمة حتى تحذفه لقلة الاستعمال.
+
 ## التحديثات
 
 النسخة التي حُمّلت من خارج Google Play تسأل GitHub عن وجود نسخة أحدث. نسخة Google Play يحدّثها المتجر.
@@ -32,7 +36,7 @@
 
 ## الأطفال والتواصل
 
-التطبيق للجميع ولا يجمع بيانات من الأطفال. لأي سؤال: github.com/Hassan0973/salati-updates/issues. آخر تحديث: 25 ديسمبر 2026.
+التطبيق للجميع ولا يجمع بيانات من الأطفال. لأي سؤال: github.com/Hassan0973/salati-updates/issues. آخر تحديث: 26 ديسمبر 2026.
 
 </div>
 
@@ -56,6 +60,10 @@ When you listen or download, recordings come from outside servers (Islamic Netwo
 
 While you use the app, your phone adds to public counters at the Abacus service: people using it now (once every five minutes), today, and all phones, and the same for your country now and today (the country only, from the time zone), with no name, device number or city. Everyone can see the numbers. You can turn this off in the settings.
 
+## Sharing and the challenge
+
+If you send the app to a friend, the file carries a random invite code that says nothing about you. When your friend first opens the app, that phone adds one to the counter of the code at the Abacus service, with nothing about the person; this does not happen if counting is turned off. Your phone asks for the counter of your own code only when you open the Share Salati page. If you take part in a challenge with friends, only the short name you type and how much you have done, in per cent, are kept in public counters at the same service, and whoever has the challenge code can see them. Nothing is sent if you do not take part, and leaving stops the sending; what was sent stays at the service until it removes unused counters.
+
 ## Updates
 
 The version downloaded outside Google Play asks GitHub whether there is a newer one. The Google Play version is updated by the store.
@@ -70,4 +78,4 @@ Notifications for the adhan and reminders, exact alarms so that it comes on the 
 
 ## Children and contact
 
-The app is for everyone and collects no data from children. Questions: github.com/Hassan0973/salati-updates/issues. Last updated: 25 December 2026.
+The app is for everyone and collects no data from children. Questions: github.com/Hassan0973/salati-updates/issues. Last updated: 26 December 2026.
