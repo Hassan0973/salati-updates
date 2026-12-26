@@ -12,7 +12,7 @@
 
 ## الصوت
 
-عند الاستماع أو التحميل تُنزَّل التسجيلات من خوادم خارجية (Islamic Network وGitHub وAssabile). وكأي اتصال بالإنترنت، يظهر لها عنوان IP. وشرح الوضوء والصلاة يقرؤه محرك الصوت في هاتفك، وقد يستعمل بعض المحركات خوادمه.
+عند الاستماع أو التحميل تُنزَّل التسجيلات من خوادم خارجية (Islamic Network وGitHub وAssabile وInternet Archive). وكأي اتصال بالإنترنت، يظهر لها عنوان IP. وشرح الوضوء والصلاة يقرؤه محرك الصوت في هاتفك، وقد يستعمل بعض المحركات خوادمه.
 
 ## عدد المستخدمين
 
@@ -50,7 +50,7 @@ If you allow it, your approximate location is used while the app is open to work
 
 ## Audio
 
-When you listen or download, recordings come from outside servers (Islamic Network, GitHub and Assabile). As with any internet connection, they see an IP address. The wudu and prayer lessons are read by your phone's own speech engine, and some engines use their servers.
+When you listen or download, recordings come from outside servers (Islamic Network, GitHub, Assabile and the Internet Archive). As with any internet connection, they see an IP address. The wudu and prayer lessons are read by your phone's own speech engine, and some engines use their servers.
 
 ## Number of users
 
