@@ -12,7 +12,7 @@
 
 ## الصوت
 
-عند الاستماع أو التحميل تُنزَّل التسجيلات من خوادم خارجية (Islamic Network وGitHub وAssabile وInternet Archive). وكأي اتصال بالإنترنت، يظهر لها عنوان IP. وشرح الوضوء والصلاة يقرؤه محرك الصوت في هاتفك، وقد يستعمل بعض المحركات خوادمه.
+عند الاستماع أو التحميل تُنزَّل التسجيلات من خوادم خارجية (Islamic Network وGitHub وAssabile وInternet Archive). وكأي اتصال بالإنترنت، يظهر لها عنوان IP. وشرح الوضوء والصلاة يقرؤه محرك الصوت في هاتفك، وقد يستعمل بعض المحركات خوادمه. وعندما تضغط زر التسميع فقط، يُستخدم الميكروفون لتتعرف خدمة الكلام في هاتفك (غالبًا من Google) على قراءتك، وقد ترسل الخدمة الصوت إلى خوادمها حسب سياستها. صلاتي لا يسجّل الصوت ولا يحفظه ولا يصل إلينا.
 
 ## عدد المستخدمين
 
@@ -32,11 +32,11 @@
 
 ## الأذونات
 
-الإشعارات للأذان والتذكير، والمنبّهات الدقيقة ليأتي في دقيقته، والموقع للمواقيت والقبلة، والتشغيل في الخلفية للأذان والتلاوة والتحميل.
+الإشعارات للأذان والتذكير، والمنبّهات الدقيقة ليأتي في دقيقته، والموقع للمواقيت والقبلة، والميكروفون للتسميع عندما تطلبه، والتشغيل في الخلفية للأذان والتلاوة والتحميل.
 
 ## الأطفال والتواصل
 
-التطبيق للجميع ولا يجمع بيانات من الأطفال. لأي سؤال: github.com/Hassan0973/salati-updates/issues. آخر تحديث: 26 ديسمبر 2026.
+التطبيق للجميع ولا يجمع بيانات من الأطفال. لأي سؤال: github.com/Hassan0973/salati-updates/issues. آخر تحديث: 27 ديسمبر 2026.
 
 </div>
 
@@ -54,7 +54,7 @@ If you allow it, your approximate location is used while the app is open to work
 
 ## Audio
 
-When you listen or download, recordings come from outside servers (Islamic Network, GitHub, Assabile and the Internet Archive). As with any internet connection, they see an IP address. The wudu and prayer lessons are read by your phone's own speech engine, and some engines use their servers.
+When you listen or download, recordings come from outside servers (Islamic Network, GitHub, Assabile and the Internet Archive). As with any internet connection, they see an IP address. The wudu and prayer lessons are read by your phone's own speech engine, and some engines use their servers. Only when you press the recite button, the microphone is used so that your phone's speech service (usually Google's) can make out your recitation, and that service may send the audio to its servers under its own policy. Salati does not record or keep the audio, and it never reaches us.
 
 ## Number of users
 
@@ -74,8 +74,8 @@ Your phone may keep a copy of the settings and the log in your Google account if
 
 ## Permissions
 
-Notifications for the adhan and reminders, exact alarms so that it comes on the minute, location for the times and the qibla, and background work for the adhan, recitation and downloads.
+Notifications for the adhan and reminders, exact alarms so that it comes on the minute, location for the times and the qibla, the microphone for reciting by heart when you ask for it, and background work for the adhan, recitation and downloads.
 
 ## Children and contact
 
-The app is for everyone and collects no data from children. Questions: github.com/Hassan0973/salati-updates/issues. Last updated: 26 December 2026.
+The app is for everyone and collects no data from children. Questions: github.com/Hassan0973/salati-updates/issues. Last updated: 27 December 2026.
