@@ -8,7 +8,7 @@
 
 ## الموقع
 
-إن سمحت به، يُستخدم موقعك التقريبي أثناء فتح التطبيق لحساب المواقيت والقبلة. يُرسل مكانك مقرّبًا (نحو 1 كم) أو اسم مدينتك إلى خدمة Aladhan للمواقيت وخدمة Open-Meteo للطقس، وفي الخلفية أيضًا: نحو مرة في اليوم للمواقيت، ونحو كل ساعة للطقس إن كانت أداة الشاشة مضافة، ويُطلب اسم المدينة من خدمة العناوين في هاتفك. وزر باحث القبلة يفتح صفحة Google في متصفحك، وهي تطلب الموقع والكاميرا بنفسها، ولا يرسل صلاتي إليها شيئًا. يمكنك كتابة المدينة بدلًا من ذلك. وعند فتح القبلة على خريطة الشوارع يُطلب موقعك الدقيق ليظهر مبناك، ويُستخدم على الهاتف ولا يُحفظ، وتُحمّل صور المنطقة الظاهرة من OpenStreetMap. وعند فتح أقرب مسجد يُرسل مكانك مقرّبًا (نحو 2 كم) إلى خدمة Overpass، وهي خدمة بحث في بيانات OpenStreetMap، لجلب المساجد حولك، وتُحسب المسافات على هاتفك.
+إن سمحت به، يُستخدم موقعك التقريبي أثناء فتح التطبيق لحساب المواقيت والقبلة. يُرسل مكانك مقرّبًا (نحو 1 كم) أو اسم مدينتك إلى خدمة Aladhan للمواقيت وخدمة Open-Meteo للطقس، وفي الخلفية أيضًا: نحو مرة في اليوم للمواقيت والطقس، ونحو كل ساعة للطقس إن كانت أداة الشاشة مضافة، ويُطلب اسم المدينة من خدمة العناوين في هاتفك. وزر باحث القبلة يفتح صفحة Google في متصفحك، وهي تطلب الموقع والكاميرا بنفسها، ولا يرسل صلاتي إليها شيئًا. يمكنك كتابة المدينة بدلًا من ذلك. وعند فتح القبلة على خريطة الشوارع يُطلب موقعك الدقيق ليظهر مبناك، ويُستخدم على الهاتف ولا يُحفظ، وتُحمّل صور المنطقة الظاهرة من OpenStreetMap. وعند فتح أقرب مسجد يُرسل مكانك مقرّبًا (نحو 2 كم) إلى خدمة Overpass، وهي خدمة بحث في بيانات OpenStreetMap، لجلب المساجد حولك، وتُحسب المسافات على هاتفك.
 
 ## الصوت
 
@@ -20,7 +20,7 @@
 
 ## المشاركة والتحدي
 
-إذا أرسلت التطبيق لصديق، يحمل الملف رقم دعوة عشوائيًا، ليس فيه شيء عنك. وعندما يفتح صديقك التطبيق أول مرة يزيد هاتفه عدّاد هذا الرقم واحدًا في خدمة Abacus، دون أي شيء عنه، ولا يحدث ذلك إن أوقف «احسبني مع المستخدمين». ولا يسأل هاتفك عن عدّاد رقمك إلا عندما تفتح صفحة «شارك صلاتي». وإذا اشتركت في تحدٍّ مع أصحابك، يُحفظ الاسم القصير الذي تكتبه ونسبة إنجازك فقط في عدّادات عامة في الخدمة نفسها، ويراهما من معه رقم التحدي. لا يُرسل شيء إن لم تشترك، والخروج يوقف الإرسال، وما أُرسل يبقى في الخدمة حتى تحذفه لقلة الاستعمال.
+إذا أرسلت التطبيق لصديق، يحمل الملف رقم دعوة عشوائيًا، ليس فيه شيء عنك. وعندما يفتح صديقك التطبيق أول مرة يزيد هاتفه عدّاد هذا الرقم واحدًا في خدمة Abacus، دون أي شيء عنه، ولا يحدث ذلك إن أوقف «احسبني مع المستخدمين». ولا يسأل هاتفك عن عدّاد رقمك إلا عندما تفتح صفحة «شارك صلاتي». وإذا اشتركت في تحدٍّ مع أصحابك، يُحفظ الاسم القصير الذي تكتبه ونسبة إنجازك، ومعهما نوع الهدف وتاريخ بدايته وعدد المشاركين ومن خرج منهم، في عدّادات عامة في الخدمة نفسها، ويراهما من معه رقم التحدي. لا يُرسل شيء إن لم تشترك، والخروج يوقف الإرسال، وما أُرسل يبقى في الخدمة حتى تحذفه لقلة الاستعمال.
 
 ## التحديثات
 
@@ -50,7 +50,7 @@ Your prayer, fasting and qadaa log stays on your phone and never reaches us. The
 
 ## Location
 
-If you allow it, your approximate location is used while the app is open to work out the times and the qibla. Your saved place, rounded to about 1 km, or the name of your city is sent to Aladhan for the times and to Open-Meteo for the weather, also in the background: about once a day for the times, and about every hour for the weather if the widget is on your home screen, and the name of the city is asked from your phone's address service. You can type a city instead. The Google Qibla Finder button opens Google's page in your browser, which asks for the location and the camera itself; Salati sends it nothing. When you open the qibla on the street map, your precise location is asked for to show your building; it is used on the phone and not stored, and pictures of the visible area come from OpenStreetMap. When you open the nearest mosque, your place, rounded to about 2 km, is sent to Overpass, a search service for OpenStreetMap data, to fetch the mosques around you; the distances are worked out on your phone.
+If you allow it, your approximate location is used while the app is open to work out the times and the qibla. Your saved place, rounded to about 1 km, or the name of your city is sent to Aladhan for the times and to Open-Meteo for the weather, also in the background: about once a day for the times and the weather, and about every hour for the weather if the widget is on your home screen, and the name of the city is asked from your phone's address service. You can type a city instead. The Google Qibla Finder button opens Google's page in your browser, which asks for the location and the camera itself; Salati sends it nothing. When you open the qibla on the street map, your precise location is asked for to show your building; it is used on the phone and not stored, and pictures of the visible area come from OpenStreetMap. When you open the nearest mosque, your place, rounded to about 2 km, is sent to Overpass, a search service for OpenStreetMap data, to fetch the mosques around you; the distances are worked out on your phone.
 
 ## Audio
 
@@ -62,7 +62,7 @@ While you use the app, your phone adds to public counters at the Abacus service:
 
 ## Sharing and the challenge
 
-If you send the app to a friend, the file carries a random invite code that says nothing about you. When your friend first opens the app, that phone adds one to the counter of the code at the Abacus service, with nothing about the person; this does not happen if counting is turned off. Your phone asks for the counter of your own code only when you open the Share Salati page. If you take part in a challenge with friends, only the short name you type and how much you have done, in per cent, are kept in public counters at the same service, and whoever has the challenge code can see them. Nothing is sent if you do not take part, and leaving stops the sending; what was sent stays at the service until it removes unused counters.
+If you send the app to a friend, the file carries a random invite code that says nothing about you. When your friend first opens the app, that phone adds one to the counter of the code at the Abacus service, with nothing about the person; this does not happen if counting is turned off. Your phone asks for the counter of your own code only when you open the Share Salati page. If you take part in a challenge with friends, the short name you type, how much you have done in per cent, the kind of goal, its start date, the number taking part and who has left are kept in public counters at the same service, and whoever has the challenge code can see them. Nothing is sent if you do not take part, and leaving stops the sending; what was sent stays at the service until it removes unused counters.
 
 ## Updates
 
